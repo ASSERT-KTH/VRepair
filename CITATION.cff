@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: VRepair
+repository-code: https://github.com/ASSERT-KTH/VRepair
+authors:
+- family-names: Chen
+  given-names: Zimin
+- family-names: Kommrusch
+  given-names: Steve
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: Neural Transfer Learning for Repairing Security Vulnerabilities in C Code
+  authors:
+  - family-names: Chen
+    given-names: Zimin
+  - family-names: Kommrusch
+    given-names: Steve
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2023
+  journal: IEEE Transactions on Software Engineering
+  doi: 10.1109/TSE.2022.3147265
+  url: https://arxiv.org/abs/2104.08308
+  identifiers:
+  - type: other
+    value: arXiv:2104.08308
